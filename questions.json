@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which transport protocol establishes a connection before sending data?",
+      "choices": ["UDP", "TCP", "IP", "ICMP"],
+      "answer": 1,
+      "duration": 12,
+      "points": 10
+    },
+    {
+      "id": "q2",
+      "prompt": "Which protocol is preferred for time-sensitive updates where a lost packet is acceptable?",
+      "choices": ["TCP", "UDP", "HTTP", "FTP"],
+      "answer": 1,
+      "duration": 12,
+      "points": 10
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the main reason TCP needs message framing, such as newline-delimited JSON?",
+      "choices": [
+        "TCP is a byte stream with no message boundaries",
+        "TCP can only send text",
+        "TCP packets always arrive out of order",
+        "TCP does not support multiple clients"
+      ],
+      "answer": 0,
+      "duration": 12,
+      "points": 10
+    },
+    {
+      "id": "q4",
+      "prompt": "Which UDP feature makes it suitable for frequent countdown broadcasts?",
+      "choices": [
+        "Guaranteed delivery",
+        "Automatic retransmission",
+        "Low overhead with no connection setup",
+        "Ordered delivery to all clients"
+      ],
+      "answer": 2,
+      "duration": 12,
+      "points": 10
+    },
+    {
+      "id": "q5",
+      "prompt": "Who should be authoritative about an answer deadline in a networked quiz?",
+      "choices": ["The client", "The server", "The fastest player", "The room host's browser"],
+      "answer": 1,
+      "duration": 12,
+      "points": 10
+    },
+    {
+      "id": "q6",
+      "prompt": "Which mechanism protects shared room and score state from race conditions?",
+      "choices": ["Locks", "Print statements", "UDP broadcasts", "Quit messages"],
+      "answer": 0,
+      "duration": 12,
+      "points": 10
+    }
+  ]
+}
