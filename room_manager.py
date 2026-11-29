@@ -389,6 +389,8 @@ class RoomManager:
                 return _error("Room no longer exists")
             if requester_id != room.host_id:
                 return _error("Only the room host can start the quiz")
+            if room.state == ACTIVE:
+                return _error("The quiz is already running")
 
             for player in room.players.values():
                 player.score = 0

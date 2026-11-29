@@ -281,6 +281,7 @@ class QuizClient:
         elif what == P.Create:
             with self.state_lock:
                 self.phase = WAITING
+                self.countdown_seen.clear()
                 self.room_id = message.get("room_id")
                 self.room_name = self.name
                 self.host_id = message.get("host_id")
