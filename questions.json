@@ -5,7 +5,7 @@
       "prompt": "Which transport protocol establishes a connection before sending data?",
       "choices": ["UDP", "TCP", "IP", "ICMP"],
       "answer": 1,
-      "duration": 12,
+      "duration": 20,
       "points": 10
     },
     {
@@ -13,7 +13,7 @@
       "prompt": "Which protocol is preferred for time-sensitive updates where a lost packet is acceptable?",
       "choices": ["TCP", "UDP", "HTTP", "FTP"],
       "answer": 1,
-      "duration": 12,
+      "duration": 20,
       "points": 10
     },
     {
@@ -26,7 +26,7 @@
         "TCP does not support multiple clients"
       ],
       "answer": 0,
-      "duration": 12,
+      "duration": 20,
       "points": 10
     },
     {
@@ -39,7 +39,7 @@
         "Ordered delivery to all clients"
       ],
       "answer": 2,
-      "duration": 12,
+      "duration": 20,
       "points": 10
     },
     {
@@ -47,7 +47,7 @@
       "prompt": "Who should be authoritative about an answer deadline in a networked quiz?",
       "choices": ["The client", "The server", "The fastest player", "The room host's browser"],
       "answer": 1,
-      "duration": 12,
+      "duration": 20,
       "points": 10
     },
     {
@@ -55,7 +55,7 @@
       "prompt": "Which mechanism protects shared room and score state from race conditions?",
       "choices": ["Locks", "Print statements", "UDP broadcasts", "Quit messages"],
       "answer": 0,
-      "duration": 12,
+      "duration": 20,
       "points": 10
     }
   ]
